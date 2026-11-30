@@ -6,6 +6,12 @@ window.addEventListener("DOMContentLoaded",function() {
   carousel.dr = 1;
   /* Challenge 1: Make the carousel rotate only when the mouse is on it.  Hint: Manipulate a flag called "rotate" between true and false. 
    Two event listeners required. */
+  carousel.addEventListener("mouseenter",function(){
+    carousel.rotate = true;
+  })
+  carousel.addEventListener("mouseleave",function(){
+    carousel.rotate = false;
+  })
   
   balloon1 = document.getElementById("balloon1"); //blue
   balloon1.y = 5
